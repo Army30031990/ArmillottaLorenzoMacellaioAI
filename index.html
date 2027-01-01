@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Armillotta Lorenzo - Macelleria & AI</title>
+    <meta name="description" content="Lorenzo Armillotta, macellaio di terzo livello e appassionato di Intelligenza Artificiale: tagli anatomici interattivi, enciclopedia del taglio, esperienza Despar Lab e podcast sulla carne.">
+    <meta property="og:title" content="Armillotta Lorenzo - Macelleria & AI">
+    <meta property="og:description" content="Macelleria e Intelligenza Artificiale insieme: tagli anatomici, enciclopedia del taglio, Despar Lab e podcast.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://armillottamacellaioai.netlify.app/">
+    <meta property="og:image" content="https://armillottamacellaioai.netlify.app/logo.jpg">
+    <link rel="icon" href="logo.jpg">
  
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -247,7 +254,7 @@
 
     <!-- ****** SPLASH SCREEN ****** -->
     <div id="splash-screen">
-        <img src="LOGOALGIF.gif" alt="Logo Loading">
+        <img src="logo.jpg" alt="Logo Armillotta Lorenzo Macellaio AI">
     </div>
 
     <div class="container">
@@ -310,7 +317,7 @@
             <!-- RIGA 2: 2 Pulsanti (Microfoni/Esperienze) -->
             <div class="grid-row-2">
                 <!-- Despar Lab IT -->
-                <a href="https://desparlabmacelleria2025.netlify.app/" target="_blank" class="nav-card">
+                <a href="https://desparlabmacelleria2025.netlify.app/" target="_blank" rel="noopener" class="nav-card">
                     <i class="fa-solid fa-microphone-lines"></i>
                     <div class="nav-card-text">
                         <h3>Esperienza Despar Lab</h3>
@@ -319,7 +326,7 @@
                 </a>
 
                 <!-- Despar Lab DE -->
-                <a href="https://desparlabmac2025de.netlify.app/" target="_blank" class="nav-card">
+                <a href="https://desparlabmac2025de.netlify.app/" target="_blank" rel="noopener" class="nav-card">
                     <i class="fa-solid fa-microphone-lines"></i>
                     <div class="nav-card-text">
                         <h3>Esperienza Despar Lab</h3>
@@ -331,7 +338,7 @@
             <!-- SEZIONE AUDIO (Card Larghe) -->
             <div class="audio-card">
                 <h3>Ascolta il Podcast sulla Carne</h3>
-                <audio controls>
+                <audio controls preload="none">
                     <source src="Podcast Carne.mp3" type="audio/mpeg">
                     Il tuo browser non supporta l'elemento audio.
                 </audio>
@@ -339,7 +346,7 @@
 
             <div class="audio-card">
                 <h3>Ascolta PodSpar - Puntata 1</h3>
-                <audio controls>
+                <audio controls preload="none">
                     <source src="PodSpar Puntata 1.wav" type="audio/wav">
                     Il tuo browser non supporta l'elemento audio.
                 </audio>
@@ -348,7 +355,8 @@
         </main>
 
         <footer>
-            <p>© 2025 Armillotta Lorenzo - Tutti i diritti riservati.</p>
+            <p>© 2025-2027 Armillotta Lorenzo - Tutti i diritti riservati.</p>
+            <p><a href="https://www.tiktok.com/@lorenzoarmillott4" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;"><i class="fa-brands fa-tiktok"></i> Seguimi su TikTok: @lorenzoarmillott4</a></p>
         </footer>
 
     </div>
@@ -359,7 +367,7 @@
             const splashScreen = document.getElementById('splash-screen');
             setTimeout(() => {
                 splashScreen.classList.add('hidden');
-            }, 3000);
+            }, 1200);
         });
     </script>
 </body>
